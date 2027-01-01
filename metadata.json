@@ -1,0 +1,6 @@
+{
+  "name": "Little Notes",
+  "description": "A cozy, tactile personal notebook and journal app with realistic paper pages, pastel sticky notes, bookmarks, and offline local storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

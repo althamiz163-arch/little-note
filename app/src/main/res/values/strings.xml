@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Little Notes</string>
+    <string name="subtitle_bookshelf">Your quiet corner for thoughts</string>
+    <string name="nav_bookshelf">Shelf</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_add_notebook">Create new notebook</string>
+    <string name="cd_open_notebook">Open notebook</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark_toggle">Toggle bookmark</string>
+    <string name="cd_add_sticky">Add sticky note</string>
+    <string name="cd_add_page">Add new page</string>
+    <string name="cd_notebook_options">Notebook options</string>
+    <string name="cd_desk_banner">Warm sunlit desk with cream linen paper, brass paperclip, and eucalyptus</string>
+    <string name="cd_empty_shelf">Illustration of vintage journals, brass fountain pen, teacup, and dried fern</string>
+</resources>
